@@ -4,6 +4,22 @@ All notable changes to this project are documented in this file.
 
 This project uses semantic versioning for the NZBGetVPN image/codebase version stored in `VERSION`.
 
+## [5.6.11] - 2026-12-24
+
+### Changed
+
+- Updated Dockerfile base image tag from `binhex/arch-int-vpn:2026050402` to `binhex/arch-int-vpn:2026112801` via `--base newest`.
+- Automatically bumped version metadata in `VERSION`, `README.md`, and `README-containers.md`.
+
+
+## [5.6.10] - 2026-12-24
+
+### Changed
+
+- Updated Dockerfile-testing base image tag from `binhex/arch-int-vpn:2026050402` to `binhex/arch-int-vpn:2026112801` via `--base newest`.
+- Automatically bumped version metadata in `VERSION`, `README.md`, and `README-containers.md`.
+
+
 ## [5.6.9] - 2026-05-12
 
 ### Fixed

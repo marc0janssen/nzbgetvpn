@@ -61,11 +61,11 @@ A `DeprecationWarning: punycode` line in deploy logs comes from a Node dependenc
 
 [NZBGet release information](https://github.com/nzbgetcom/nzbget/releases)
 
-* NZBGetVPN image/codebase version: 5.6.9
-* NZBGET Current stable version: 26.1
-* NZBGET Current testing version: 26.2-testing-20260508
-* Base image stable tag: binhex/arch-int-vpn:2026050402
-* Base image testing tag: binhex/arch-int-vpn:2026050402
+* NZBGetVPN image/codebase version: 5.6.11
+* NZBGET Current stable version: 26.3
+* NZBGET Current testing version: 27.0.0-testing-20261223
+* Base image stable tag: binhex/arch-int-vpn:2026112801
+* Base image testing tag: binhex/arch-int-vpn:2026112801
 
 The NZBGetVPN image/codebase version is stored in `VERSION`.
 
